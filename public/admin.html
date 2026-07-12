@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+<title>Cafe Admin Dashboard</title>
+
+<link rel="stylesheet" href="admin.css">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+</head>
+
+
+<body>
+
+
+<!-- LOGIN -->
+
+<div id="loginPage" class="login-box">
+
+<h1>
+☕ Cafe Admin
+</h1>
+
+
+<input 
+id="username"
+placeholder="Username"
+>
+
+
+<input 
+id="password"
+type="password"
+placeholder="Password"
+>
+
+
+<button onclick="login()">
+Login
+</button>
+
+
+<p id="loginMessage"></p>
+
+
+</div>
+
+
+
+
+
+<!-- DASHBOARD -->
+
+<div id="dashboard" class="dashboard" style="display:none">
+
+
+<header>
+
+<h1>
+Cafe Menu Manager
+</h1>
+
+
+<button onclick="logout()">
+Logout
+</button>
+
+
+</header>
+
+
+
+
+
+<section>
+
+
+<h2>
+Add New Menu Item
+</h2>
+
+
+
+<form id="addForm">
+
+
+<input
+id="name"
+placeholder="Food name"
+required
+>
+
+
+<input
+id="description"
+placeholder="Description"
+>
+
+
+<input
+id="price"
+type="number"
+placeholder="Price"
+required
+>
+
+
+<select id="category">
+
+
+<option value="1">
+Drinks
+</option>
+
+
+<option value="2">
+Breakfast
+</option>
+
+
+<option value="3">
+Lunch
+</option>
+
+
+<option value="4">
+Dinner
+</option>
+
+
+<option value="5">
+Desserts
+</option>
+
+
+</select>
+
+
+<input
+id="image"
+type="file"
+>
+
+
+<button type="submit">
+Add Food
+</button>
+
+
+</form>
+
+
+</section>
+
+
+
+
+
+
+<section>
+
+<h2>
+All Menu Items
+</h2>
+
+
+<div id="items">
+
+</div>
+
+
+</section>
+
+
+
+
+
+
+
+<!-- UPDATE SECTION -->
+
+<section id="updateSection" style="display:none">
+
+
+<h2>
+Update Food
+</h2>
+
+
+<form id="updateForm">
+
+
+<input id="updateId" type="hidden">
+
+
+<input
+id="updateName"
+placeholder="Food name"
+required
+>
+
+
+<input
+id="updateDescription"
+placeholder="Description"
+>
+
+
+<input
+id="updatePrice"
+type="number"
+placeholder="Price"
+required
+>
+
+
+<select id="updateCategory">
+
+<option value="1">
+Drinks
+</option>
+
+<option value="2">
+Breakfast
+</option>
+
+<option value="3">
+Lunch
+</option>
+
+<option value="4">
+Dinner
+</option>
+
+<option value="5">
+Desserts
+</option>
+
+
+</select>
+
+
+<input
+id="updateImage"
+type="file"
+>
+
+
+<button type="submit">
+Update
+</button>
+
+
+<button type="button" onclick="cancelUpdate()">
+Cancel
+</button>
+
+
+</form>
+
+
+</section>
+
+
+
+</div>
+
+
+
+
+
+<script src="admin.js"></script>
+
+
+</body>
+
+</html>

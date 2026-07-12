@@ -1,0 +1,661 @@
+*{
+
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Segoe UI',sans-serif;
+
+}
+
+
+
+body{
+
+background:#faf5ef;
+
+color:#333;
+
+}
+
+
+
+
+
+.hero{
+
+height:75vh;
+
+background:
+
+linear-gradient(
+rgba(0,0,0,.55),
+rgba(0,0,0,.55)
+),
+
+url("https://images.unsplash.com/photo-1509042239860-f550ce710b93");
+
+
+background-size:cover;
+
+background-position:center;
+
+
+display:flex;
+
+justify-content:center;
+
+align-items:center;
+
+
+text-align:center;
+
+color:white;
+
+
+}
+
+
+
+
+.hero h1{
+
+font-size:45px;
+
+margin-bottom:20px;
+
+
+}
+
+
+
+
+.hero p{
+
+font-size:20px;
+
+margin-bottom:30px;
+
+
+}
+
+
+
+
+
+button{
+
+
+background:#8b5e34;
+
+color:white;
+
+border:none;
+
+padding:12px 25px;
+
+border-radius:30px;
+
+cursor:pointer;
+
+font-size:16px;
+
+
+}
+
+
+
+
+
+.menu{
+
+padding:50px 7%;
+
+}
+
+
+
+
+.menu h2{
+
+text-align:center;
+
+font-size:40px;
+
+margin-bottom:30px;
+
+
+}
+
+
+
+
+.search-box{
+
+text-align:center;
+
+margin-bottom:25px;
+
+
+}
+
+
+
+
+.search-box input{
+
+
+width:90%;
+
+max-width:500px;
+
+padding:15px;
+
+border-radius:30px;
+
+border:1px solid #ddd;
+
+
+}
+
+
+
+
+.categories{
+
+
+display:flex;
+
+justify-content:center;
+
+flex-wrap:wrap;
+
+gap:15px;
+
+margin-bottom:40px;
+
+
+}
+
+
+
+
+.menu-grid{
+
+
+display:grid;
+
+grid-template-columns:
+
+repeat(auto-fit,minmax(260px,1fr));
+
+gap:25px;
+
+
+}
+
+
+
+
+
+.card{
+
+
+background:white;
+
+border-radius:20px;
+
+overflow:hidden;
+
+box-shadow:
+
+0 10px 25px rgba(0,0,0,.1);
+
+
+transition:.3s;
+
+
+}
+
+
+
+.card:hover{
+
+transform:translateY(-10px);
+
+
+}
+
+
+
+
+.card img{
+
+
+width:100%;
+
+height:220px;
+
+object-fit:cover;
+
+
+}
+
+
+
+
+
+.card-content{
+
+padding:20px;
+
+}
+
+
+
+
+.card-content h3{
+
+
+color:#6b4226;
+
+font-size:22px;
+
+
+}
+
+
+
+.card-content p{
+
+
+margin-top:10px;
+
+
+}
+
+
+
+.price{
+
+
+margin-top:15px;
+
+font-size:22px;
+
+font-weight:bold;
+
+color:#c28a45;
+
+
+}
+
+
+
+
+footer{
+
+
+background:#4b2e1e;
+
+color:white;
+
+padding:40px;
+
+text-align:center;
+
+
+}
+/* ========================= */
+/* VIEW BUTTONS */
+/* ========================= */
+
+.view-buttons{
+
+display:flex;
+
+justify-content:center;
+
+gap:15px;
+
+margin:30px 0;
+
+}
+
+.view-buttons button{
+
+padding:12px 25px;
+
+border:none;
+
+border-radius:30px;
+
+cursor:pointer;
+
+font-size:16px;
+
+font-weight:bold;
+
+background:#222;
+
+color:white;
+
+transition:.3s;
+
+}
+
+.view-buttons button:hover{
+
+transform:translateY(-3px);
+
+background:#d4af37;
+
+color:black;
+
+}
+
+/* ========================= */
+/* GRID VIEW */
+/* ========================= */
+
+.grid-view{
+
+display:grid;
+
+grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+
+gap:25px;
+
+}
+
+/* ========================= */
+/* LIST VIEW */
+/* ========================= */
+
+.list-view{
+
+display:flex;
+
+flex-direction:column;
+
+gap:20px;
+
+}
+
+.list-view .card{
+
+display:flex;
+
+align-items:center;
+
+padding:15px;
+
+}
+
+.list-view .card img{
+
+width:180px;
+
+height:140px;
+
+margin-right:20px;
+
+border-radius:15px;
+
+object-fit:cover;
+
+}
+
+.list-view .card-content{
+
+flex:1;
+
+}
+
+.grid-view .card img{
+
+width:100%;
+
+height:220px;
+
+object-fit:cover;
+
+border-radius:15px;
+
+}
+/* ================================= */
+/* MOBILE FIRST RESPONSIVE DESIGN */
+/* ================================= */
+
+
+/* Default mobile layout */
+
+.menu-container,
+#menuContainer {
+
+    width: 100%;
+
+    padding: 15px;
+
+}
+
+
+.grid-view {
+
+    display: grid;
+
+    grid-template-columns: 1fr;
+
+    gap: 18px;
+
+}
+
+
+.card {
+
+    width: 100%;
+
+    border-radius: 18px;
+
+    overflow: hidden;
+
+    background: white;
+
+    box-shadow: 0 5px 20px rgba(0,0,0,0.12);
+
+}
+
+
+.card img {
+
+    width:100%;
+
+    height:220px;
+
+    object-fit:cover;
+
+}
+
+
+
+.card-content {
+
+    padding:18px;
+
+}
+
+
+.card-content h3 {
+
+    font-size:22px;
+
+    margin-bottom:10px;
+
+}
+
+
+.card-content p {
+
+    font-size:15px;
+
+    line-height:1.5;
+
+}
+
+
+
+.price {
+
+    font-size:20px;
+
+    font-weight:bold;
+
+    margin-top:12px;
+
+}
+
+
+
+
+
+/* ================================= */
+/* TABLETS */
+/* ================================= */
+
+@media (min-width:600px){
+
+
+.grid-view {
+
+    grid-template-columns:
+    repeat(2,1fr);
+
+}
+
+
+.card img {
+
+    height:240px;
+
+}
+
+
+}
+
+
+
+
+
+
+/* ================================= */
+/* DESKTOP */
+/* ================================= */
+
+
+@media (min-width:1024px){
+
+
+#menuContainer {
+
+    max-width:1200px;
+
+    margin:auto;
+
+}
+
+
+
+.grid-view {
+
+    grid-template-columns:
+    repeat(3,1fr);
+
+}
+
+
+.card img {
+
+    height:260px;
+
+}
+
+
+}
+
+
+
+
+
+
+/* ================================= */
+/* LIST VIEW MOBILE */
+/* ================================= */
+
+
+.list-view .card {
+
+
+display:flex;
+
+flex-direction:row;
+
+}
+
+
+
+.list-view .card img {
+
+
+width:120px;
+
+height:120px;
+
+flex-shrink:0;
+
+
+}
+
+
+
+.list-view .card-content {
+
+
+padding:15px;
+
+
+}
+
+
+
+
+
+
+/* ================================= */
+/* SMALL PHONES */
+/* ================================= */
+
+
+@media(max-width:380px){
+
+
+.card img{
+
+height:180px;
+
+}
+
+
+.card-content h3{
+
+font-size:18px;
+
+}
+
+
+.price{
+
+font-size:18px;
+
+}
+
+
+}

@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+
+<title>Cafe Menu</title>
+
+
+<link rel="stylesheet" href="style.css">
+
+
+</head>
+
+
+<body>
+
+
+<header class="hero">
+
+
+<div class="hero-content">
+
+
+<h1>
+☕ Welcome To Our Cafe
+</h1>
+
+
+<p>
+Fresh Taste • Quality Food • Beautiful Moments
+</p>
+
+
+<button onclick="openMenu()">
+View Menu
+</button>
+
+
+</div>
+
+
+</header>
+
+
+
+
+<div class="view-buttons">
+
+    <button onclick="setGridView()">
+        ⬜ Grid
+    </button>
+
+    <button onclick="setListView()">
+        ☰ List
+    </button>
+
+</div>
+<section class="menu">
+
+
+<h2>
+Our Menu
+</h2>
+
+
+
+<div class="search-box">
+
+
+<input 
+id="search"
+placeholder="Search food..."
+onkeyup="searchFood()"
+>
+
+
+</div>
+
+
+
+
+
+<div class="categories">
+
+
+<button onclick="filterCategory('All')">
+All
+</button>
+
+
+<button onclick="filterCategory('Drinks')">
+☕ Drinks
+</button>
+
+
+<button onclick="filterCategory('Breakfast')">
+🍳 Breakfast
+</button>
+
+
+<button onclick="filterCategory('Lunch')">
+🍔 Lunch
+</button>
+
+
+<button onclick="filterCategory('Dinner')">
+🍽 Dinner
+</button>
+
+
+<button onclick="filterCategory('Desserts')">
+🍰 Desserts
+</button>
+
+
+</div>
+
+
+
+
+
+<div id="menuContainer" class="grid-view"></div>
+
+
+
+</section>
+
+
+
+
+
+
+<footer>
+
+
+<h3>
+Visit Our Cafe
+</h3>
+
+
+<p>
+Open Every Day • Fresh Food Guaranteed
+</p>
+
+
+</footer>
+
+
+
+
+
+<script src="script.js"></script>
+
+
+</body>
+
+</html>
